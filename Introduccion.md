@@ -7,3 +7,4 @@ El objetivo de esta guía es proporcionar pasos sistemáticos para la limpieza d
 Se espera que los usuarios tengan un conocimiento básico de Scopus y OntoRefine. Esta guía se recomienda a investigadores y profesionales interesados en la limpieza de datos de documentos en Scopus, con el fin de mejorar la calidad de los conjuntos de datos y obtener resultados más precisos en sus investigaciones académicas.
 
 A continuación, presentaremos los pasos detallados para llevar a cabo la limpieza del conjunto de datos utilizando OntoRefine, con ejemplos y explicaciones claras para facilitar su aplicación.
+
